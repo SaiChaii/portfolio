@@ -232,7 +232,7 @@ function Home() {
 
   return (
     <div className="scroll-smooth flex flex-col items-center bg-neutral-900 min-h-screen">
-      <header className="sticky top-0 z-20 w-full bg-neutral-900/80 backdrop-blur border-b border-neutral-700">
+      <header className="sticky top-0 z-50 w-full bg-neutral-900/95 backdrop-blur-md border-b border-neutral-700">
         <div className="px-4 py-3 md:px-8">
           <div className="flex items-center justify-between md:hidden">
             <div className="text-lg font-semibold text-white">SaiChaii.dev</div>
