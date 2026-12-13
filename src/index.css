@@ -1,1 +1,36 @@
 @import "tailwindcss";
+
+.icarus-story-text {
+  mask-image: radial-gradient(
+    ellipse 58% 52% at center,
+    black 45%,
+    transparent 90%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 58% 52% at center,
+    black 45%,
+    transparent 90%
+  );
+}
+
+.experience-view {
+  animation: experience-view-in 240ms ease-out both;
+}
+
+@keyframes experience-view-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-view {
+    animation: none;
+  }
+}
